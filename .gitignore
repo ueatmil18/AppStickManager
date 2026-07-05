@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.python-version
+.venv/
+venv/
+
+# Tooling
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+
+# Build and packaging
+build/
+dist/
+release/
+*.spec.bak
+
+# Runtime data
+backups/
+cache/
+exports/
+logs/
+workspace/
+
+# Local images and large binaries
+imagenes/
+*.img
+*.iso
+*.zip
+*.7z
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

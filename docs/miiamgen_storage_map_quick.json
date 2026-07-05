@@ -1,0 +1,616 @@
+{
+  "image_path": "D:\\Proyectos2026\\appstickmanager\\imagenes\\MIIAMGEN.img",
+  "file_size_bytes": 15634268160,
+  "mode": "quick",
+  "block_size_bytes": 16777216,
+  "analyzed_ranges": [
+    {
+      "start": 0,
+      "end": 536870912,
+      "start_hex": "0x00000000",
+      "end_hex": "0x20000000"
+    },
+    {
+      "start": 15500050432,
+      "end": 15634268160,
+      "start_hex": "0x39BE00000",
+      "end_hex": "0x3A3E00000"
+    }
+  ],
+  "blocks": [
+    {
+      "offset_start": 0,
+      "offset_end": 16777216,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 4.626409473592002,
+      "zero_percentage": 54.30703163146973,
+      "signatures_summary": {
+        "android_boot": 1,
+        "db_text": 4,
+        "ext_superblock": 124,
+        "fat16": 1,
+        "fat32": 1,
+        "jpg": 1,
+        "uboot": 2
+      },
+      "probable_type": "boot",
+      "offset_start_hex": "0x00000000",
+      "offset_end_hex": "0x01000000"
+    },
+    {
+      "offset_start": 16777216,
+      "offset_end": 33554432,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 5.002744313328186,
+      "zero_percentage": 47.99949526786804,
+      "signatures_summary": {
+        "db_text": 5,
+        "ext_superblock": 85,
+        "jpg": 16,
+        "sqlite": 4
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x01000000",
+      "offset_end_hex": "0x02000000"
+    },
+    {
+      "offset_start": 33554432,
+      "offset_end": 50331648,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 6.534420261908541,
+      "zero_percentage": 28.05975079536438,
+      "signatures_summary": {
+        "db_text": 4,
+        "ext_superblock": 133,
+        "jpg": 3,
+        "sqlite": 2
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x02000000",
+      "offset_end_hex": "0x03000000"
+    },
+    {
+      "offset_start": 50331648,
+      "offset_end": 67108864,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 7.055092227274498,
+      "zero_percentage": 19.13558840751648,
+      "signatures_summary": {
+        "db_text": 3,
+        "ext_superblock": 158,
+        "jpg": 35
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x03000000",
+      "offset_end_hex": "0x04000000"
+    },
+    {
+      "offset_start": 67108864,
+      "offset_end": 83886080,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 6.772939273527244,
+      "zero_percentage": 12.317287921905518,
+      "signatures_summary": {
+        "db_text": 2,
+        "ext_superblock": 26
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x04000000",
+      "offset_end_hex": "0x05000000"
+    },
+    {
+      "offset_start": 83886080,
+      "offset_end": 100663296,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 6.773890959402735,
+      "zero_percentage": 18.57927441596985,
+      "signatures_summary": {
+        "db_text": 2,
+        "ext_superblock": 74,
+        "jpg": 3,
+        "wav": 2
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x05000000",
+      "offset_end_hex": "0x06000000"
+    },
+    {
+      "offset_start": 100663296,
+      "offset_end": 117440512,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 6.507179348872942,
+      "zero_percentage": 23.664838075637817,
+      "signatures_summary": {
+        "db_text": 3,
+        "ext_superblock": 62,
+        "jpg": 10,
+        "png": 2,
+        "wav": 19,
+        "xml": 2,
+        "zip": 1,
+        "zip_empty": 1
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x06000000",
+      "offset_end_hex": "0x07000000"
+    },
+    {
+      "offset_start": 117440512,
+      "offset_end": 134217728,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 5.799944524182766,
+      "zero_percentage": 35.01983880996704,
+      "signatures_summary": {
+        "ext_superblock": 56,
+        "jpg": 1,
+        "png": 1,
+        "retroarch": 2,
+        "wav": 1
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x07000000",
+      "offset_end_hex": "0x08000000"
+    },
+    {
+      "offset_start": 134217728,
+      "offset_end": 150994944,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 6.0953430946803655,
+      "zero_percentage": 24.173736572265625,
+      "signatures_summary": {
+        "db_text": 1,
+        "ext_superblock": 31,
+        "jpg": 28,
+        "png": 2,
+        "retroarch": 2,
+        "wav": 2,
+        "xml": 1
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x08000000",
+      "offset_end_hex": "0x09000000"
+    },
+    {
+      "offset_start": 150994944,
+      "offset_end": 167772160,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 3.657854239334423,
+      "zero_percentage": 64.45384621620178,
+      "signatures_summary": {
+        "ext_superblock": 44,
+        "jpg": 60,
+        "png": 88
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x09000000",
+      "offset_end_hex": "0x0A000000"
+    },
+    {
+      "offset_start": 167772160,
+      "offset_end": 184549376,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 6.500288134972819,
+      "zero_percentage": 24.299657344818115,
+      "signatures_summary": {
+        "db_text": 3,
+        "ext_superblock": 68,
+        "jpg": 192,
+        "png": 172,
+        "retroarch": 3,
+        "sqlite": 1,
+        "wav": 10
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x0A000000",
+      "offset_end_hex": "0x0B000000"
+    },
+    {
+      "offset_start": 184549376,
+      "offset_end": 201326592,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 6.1082109423548765,
+      "zero_percentage": 24.912744760513306,
+      "signatures_summary": {
+        "ext_superblock": 55,
+        "jpg": 5,
+        "png": 1,
+        "retroarch": 3,
+        "wav": 1,
+        "xml": 5
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x0B000000",
+      "offset_end_hex": "0x0C000000"
+    },
+    {
+      "offset_start": 201326592,
+      "offset_end": 218103808,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 4.733008087415477,
+      "zero_percentage": 47.61506915092468,
+      "signatures_summary": {
+        "ext_superblock": 58,
+        "jpg": 8,
+        "retroarch": 1,
+        "zip_empty": 1
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x0C000000",
+      "offset_end_hex": "0x0D000000"
+    },
+    {
+      "offset_start": 218103808,
+      "offset_end": 234881024,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 6.179597507298621,
+      "zero_percentage": 32.351016998291016,
+      "signatures_summary": {
+        "ext_superblock": 102,
+        "jpg": 24,
+        "png": 233,
+        "wav": 3
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x0D000000",
+      "offset_end_hex": "0x0E000000"
+    },
+    {
+      "offset_start": 234881024,
+      "offset_end": 251658240,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 6.472040448881745,
+      "zero_percentage": 29.393315315246582,
+      "signatures_summary": {
+        "db_text": 1,
+        "ext_superblock": 124,
+        "jpg": 9,
+        "retroarch": 2
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x0E000000",
+      "offset_end_hex": "0x0F000000"
+    },
+    {
+      "offset_start": 251658240,
+      "offset_end": 268435456,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 6.918965558601993,
+      "zero_percentage": 20.55729627609253,
+      "signatures_summary": {
+        "db_text": 2,
+        "ext_superblock": 163,
+        "jpg": 48,
+        "png": 1,
+        "retroarch": 5,
+        "wav": 10,
+        "xml": 54,
+        "zip_empty": 1
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x0F000000",
+      "offset_end_hex": "0x10000000"
+    },
+    {
+      "offset_start": 268435456,
+      "offset_end": 285212672,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 6.518256291909232,
+      "zero_percentage": 22.26387858390808,
+      "signatures_summary": {
+        "db_text": 3,
+        "ext_superblock": 37,
+        "jpg": 6,
+        "png": 2,
+        "wav": 27,
+        "xml": 4,
+        "zip": 1,
+        "zip_empty": 1
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x10000000",
+      "offset_end_hex": "0x11000000"
+    },
+    {
+      "offset_start": 285212672,
+      "offset_end": 301989888,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 6.220815603875269,
+      "zero_percentage": 28.646457195281982,
+      "signatures_summary": {
+        "db_text": 1,
+        "ext_superblock": 46,
+        "jpg": 1,
+        "retroarch": 1,
+        "wav": 11
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x11000000",
+      "offset_end_hex": "0x12000000"
+    },
+    {
+      "offset_start": 301989888,
+      "offset_end": 318767104,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 6.82207877405146,
+      "zero_percentage": 19.224607944488525,
+      "signatures_summary": {
+        "ext_superblock": 82,
+        "jpg": 89,
+        "png": 3,
+        "wav": 1
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x12000000",
+      "offset_end_hex": "0x13000000"
+    },
+    {
+      "offset_start": 318767104,
+      "offset_end": 335544320,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 2.3002230025571087,
+      "zero_percentage": 79.65955138206482,
+      "signatures_summary": {
+        "db_text": 1,
+        "ext_superblock": 40,
+        "jpg": 5
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x13000000",
+      "offset_end_hex": "0x14000000"
+    },
+    {
+      "offset_start": 335544320,
+      "offset_end": 352321536,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 0.0017452366683225484,
+      "zero_percentage": 99.98893141746521,
+      "signatures_summary": {
+        "ext_superblock": 1
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x14000000",
+      "offset_end_hex": "0x15000000"
+    },
+    {
+      "offset_start": 352321536,
+      "offset_end": 369098752,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 1.8500503906392547,
+      "zero_percentage": 82.286536693573,
+      "signatures_summary": {
+        "db_text": 1,
+        "ext_superblock": 2,
+        "sqlite": 1
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x15000000",
+      "offset_end_hex": "0x16000000"
+    },
+    {
+      "offset_start": 369098752,
+      "offset_end": 385875968,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 0.001695559497510415,
+      "zero_percentage": 99.98915791511536,
+      "signatures_summary": {
+        "ext_superblock": 1
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x16000000",
+      "offset_end_hex": "0x17000000"
+    },
+    {
+      "offset_start": 385875968,
+      "offset_end": 402653184,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 0.735623344840358,
+      "zero_percentage": 94.5041835308075,
+      "signatures_summary": {
+        "ext_superblock": 11
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x17000000",
+      "offset_end_hex": "0x18000000"
+    },
+    {
+      "offset_start": 402653184,
+      "offset_end": 419430400,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 0.10102102211083962,
+      "zero_percentage": 99.2734432220459,
+      "signatures_summary": {},
+      "probable_type": "empty",
+      "offset_start_hex": "0x18000000",
+      "offset_end_hex": "0x19000000"
+    },
+    {
+      "offset_start": 419430400,
+      "offset_end": 436207616,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 0.0,
+      "zero_percentage": 100.0,
+      "signatures_summary": {},
+      "probable_type": "empty",
+      "offset_start_hex": "0x19000000",
+      "offset_end_hex": "0x1A000000"
+    },
+    {
+      "offset_start": 436207616,
+      "offset_end": 452984832,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 0.07321007548431609,
+      "zero_percentage": 99.49148297309875,
+      "signatures_summary": {},
+      "probable_type": "empty",
+      "offset_start_hex": "0x1A000000",
+      "offset_end_hex": "0x1B000000"
+    },
+    {
+      "offset_start": 452984832,
+      "offset_end": 469762048,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 0.0,
+      "zero_percentage": 100.0,
+      "signatures_summary": {},
+      "probable_type": "empty",
+      "offset_start_hex": "0x1B000000",
+      "offset_end_hex": "0x1C000000"
+    },
+    {
+      "offset_start": 469762048,
+      "offset_end": 486539264,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 0.0,
+      "zero_percentage": 100.0,
+      "signatures_summary": {},
+      "probable_type": "empty",
+      "offset_start_hex": "0x1C000000",
+      "offset_end_hex": "0x1D000000"
+    },
+    {
+      "offset_start": 486539264,
+      "offset_end": 503316480,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 0.969840572939622,
+      "zero_percentage": 92.49785542488098,
+      "signatures_summary": {
+        "ext_superblock": 15
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x1D000000",
+      "offset_end_hex": "0x1E000000"
+    },
+    {
+      "offset_start": 503316480,
+      "offset_end": 520093696,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 0.8009584468326629,
+      "zero_percentage": 93.91765594482422,
+      "signatures_summary": {
+        "ext_superblock": 6
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x1E000000",
+      "offset_end_hex": "0x1F000000"
+    },
+    {
+      "offset_start": 520093696,
+      "offset_end": 536870912,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 0.0,
+      "zero_percentage": 100.0,
+      "signatures_summary": {},
+      "probable_type": "empty",
+      "offset_start_hex": "0x1F000000",
+      "offset_end_hex": "0x20000000"
+    },
+    {
+      "offset_start": 15500050432,
+      "offset_end": 15516827648,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 4.873227348122767,
+      "zero_percentage": 49.903613328933716,
+      "signatures_summary": {
+        "ext_superblock": 27
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x39BE00000",
+      "offset_end_hex": "0x39CE00000"
+    },
+    {
+      "offset_start": 15516827648,
+      "offset_end": 15533604864,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 7.174533516016759,
+      "zero_percentage": 15.115970373153687,
+      "signatures_summary": {
+        "ext_superblock": 44,
+        "jpg": 1
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x39CE00000",
+      "offset_end_hex": "0x39DE00000"
+    },
+    {
+      "offset_start": 15533604864,
+      "offset_end": 15550382080,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 5.438083889667197,
+      "zero_percentage": 41.96048378944397,
+      "signatures_summary": {
+        "db_text": 2,
+        "ext_superblock": 101,
+        "jpg": 2
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x39DE00000",
+      "offset_end_hex": "0x39EE00000"
+    },
+    {
+      "offset_start": 15550382080,
+      "offset_end": 15567159296,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 7.1800489292199785,
+      "zero_percentage": 17.28234887123108,
+      "signatures_summary": {
+        "db_text": 4,
+        "ext_superblock": 283
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x39EE00000",
+      "offset_end_hex": "0x39FE00000"
+    },
+    {
+      "offset_start": 15567159296,
+      "offset_end": 15583936512,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 6.693732065211692,
+      "zero_percentage": 14.336854219436646,
+      "signatures_summary": {
+        "db_text": 18,
+        "ext_superblock": 391
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x39FE00000",
+      "offset_end_hex": "0x3A0E00000"
+    },
+    {
+      "offset_start": 15583936512,
+      "offset_end": 15600713728,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 2.416369183843016,
+      "zero_percentage": 0.0041544437408447266,
+      "signatures_summary": {},
+      "probable_type": "unknown",
+      "offset_start_hex": "0x3A0E00000",
+      "offset_end_hex": "0x3A1E00000"
+    },
+    {
+      "offset_start": 15600713728,
+      "offset_end": 15617490944,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 2.41599522137291,
+      "zero_percentage": 0.0036656856536865234,
+      "signatures_summary": {},
+      "probable_type": "unknown",
+      "offset_start_hex": "0x3A1E00000",
+      "offset_end_hex": "0x3A2E00000"
+    },
+    {
+      "offset_start": 15617490944,
+      "offset_end": 15634268160,
+      "size_bytes": 16777216,
+      "entropy_bits_per_byte": 5.793555477899849,
+      "zero_percentage": 23.9934504032135,
+      "signatures_summary": {
+        "db_text": 2,
+        "ext_superblock": 136,
+        "jpg": 4,
+        "png": 1
+      },
+      "probable_type": "filesystem",
+      "offset_start_hex": "0x3A2E00000",
+      "offset_end_hex": "0x3A3E00000"
+    }
+  ]
+}
